@@ -98,56 +98,56 @@ This project helped me strengthen my practical knowledge of Python, SQL, MySQL, 
 📊 Superstore Sales & Business Performance Analysis – 8 Phases
 Phase 1 – Project Planning & Understanding
 
-- Defined project objectives.
-- Understood business requirements.
-- Identified key performance indicators (KPIs).
+ - Defined project objectives.
+ - Understood business requirements.
+ - Identified key performance indicators (KPIs).
+
+Phase 2 – Data Collection & Understanding
   
-  Phase 2 – Data Collection & Understanding
+ - Collected the Sample Superstore dataset.
+ - Explored 9,994 records and 23 columns.
+ - Understood data types and business attributes.
   
-- Collected the Sample Superstore dataset.
-- Explored 9,994 records and 23 columns.
-- Understood data types and business attributes.
+Phase 3 – Data Cleaning & Preprocessing
   
-  Phase 3 – Data Cleaning & Preprocessing
+ - Used Python and Pandas.
+ - Handled date columns.
+ - Created Year and Month features.
+ - Checked missing values and duplicates.
   
-- Used Python and Pandas.
-- Handled date columns.
-- Created Year and Month features.
-- Checked missing values and duplicates.
+Phase 4 – Exploratory Data Analysis (EDA)
   
-  Phase 4 – Exploratory Data Analysis (EDA)
+ - Sales and profit analysis.
+ - Customer and regional analysis.
+ - Discount and shipping analysis.
+ - Visualizations using Matplotlib and Seaborn.
   
-- Sales and profit analysis.
-- Customer and regional analysis.
-- Discount and shipping analysis.
-- Visualizations using Matplotlib and Seaborn.
+Phase 5 – Database Development & SQL Analysis
   
-  Phase 5 – Database Development & SQL Analysis
+ - Created MySQL database.
+ - Imported cleaned data.
+ - Developed SQL business queries.
+ - Used JOINs, CTEs, subqueries and window functions.
   
-- Created MySQL database.
-- Imported cleaned data.
-- Developed SQL business queries.
-- Used JOINs, CTEs, subqueries and window functions.
+Phase 6 – Business Intelligence & DAX
   
-  Phase 6 – Business Intelligence & DAX
+ - Connected cleaned data to Power BI.
+ - Created DAX measures.
+ - Calculated Total Sales, Total Profit, Total Orders and Profit Margin.
   
-- Connected cleaned data to Power BI.
-- Created DAX measures.
-- Calculated Total Sales, Total Profit, Total Orders and Profit Margin.
+Phase 7 – Dashboard Development & Visualization
   
-  Phase 7 – Dashboard Development & Visualization
+ - Created KPI cards.
+ - Developed sales and profit charts.
+ - Created customer and regional performance visuals.
+ - Added geographical sales map.
   
-- Created KPI cards.
-- Developed sales and profit charts.
-- Created customer and regional performance visuals.
-- Added geographical sales map.
+Phase 8 – Documentation & Deployment
   
-  Phase 8 – Documentation & Deployment
-  
-- Prepared GitHub README.
-- Organized project files.
-- Uploaded the project to GitHub.
-- Prepared the project for portfolio presentation.
+ - Prepared GitHub README.
+ - Organized project files.
+ - Uploaded the project to GitHub.
+ - Prepared the project for portfolio presentation.
 
 ## 🏗️ Project Architecture – End-to-End Workflow
 
